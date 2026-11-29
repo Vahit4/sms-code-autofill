@@ -1,0 +1,16 @@
+# تنظیمات و رازها
+service/config.py
+extension/config.js
+.env
+
+# پایتون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# سیستم/ادیتور
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
