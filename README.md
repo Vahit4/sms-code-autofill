@@ -2,7 +2,7 @@
 
 # SMS Code Autofill
 
-A Microsoft Edge extension (Manifest V3) plus a small local Python service that automatically fills the SMS one-time code (OTP) on the `*.pec.ir` login page.
+A Microsoft Edge extension (Manifest V3) plus a small local Python service that automatically fills the SMS one-time code (OTP) on the `*.ex.ir` login page.
 
 The extension never touches the captcha. After the code is filled, focus moves to the captcha field so you can type it yourself.
 
